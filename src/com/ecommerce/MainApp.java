@@ -6,15 +6,15 @@ import com.ecommerce.service.*;
 
 public class MainApp {
     public static void main(String[] args) {
-        UserService userService = new UserService();
-        ProductService productService = new ProductService();
-        CartService cartService = new CartService();
-        OrderService orderService = new OrderService();
+        var userService = new UserService();
+        var productService = new ProductService();
+        var cartService = new CartService();
+        var orderService = new OrderService();
 
-        User user = userService.registerUser("Alice", "alice@test.com");
+        var user = userService.registerUser("Alice", "alice@test.com");
 
-        Product p1 = productService.addProduct("Laptop", 50000);
-        Product p2 = productService.addProduct("Mouse", 500);
+        var p1 = productService.addProduct("Laptop", 50000);
+        var p2 = productService.addProduct("Mouse", 500);
 
         cartService.addToCart(p1, 1);
         cartService.addToCart(p2, 2);

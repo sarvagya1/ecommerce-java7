@@ -9,7 +9,7 @@ public class UserService {
 
     public User registerUser(String name, String email) {
         int id = IdGenerator.generateId();
-        User user = new User(id, name, email);
+        var user = new User(id, name, email);
         userRepository.save(user);
         return user;
     }

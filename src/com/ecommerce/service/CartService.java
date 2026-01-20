@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class CartService {
-    private List<CartItem> cart = new ArrayList<CartItem>();
+    private List<CartItem> cart = new ArrayList<>();
 
     public void addToCart(Product product, int quantity) {
         cart.add(new CartItem(product, quantity));

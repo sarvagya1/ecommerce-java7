@@ -5,7 +5,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class ProductRepository {
-    private Map<Integer, Product> products = new HashMap<Integer, Product>();
+    private Map<Integer, Product> products = new HashMap<>();
 
     public void save(Product product) {
         products.put(product.getId(), product);

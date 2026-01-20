@@ -9,7 +9,7 @@ public class ProductService {
 
     public Product addProduct(String name, double price) {
         int id = IdGenerator.generateId();
-        Product product = new Product(id, name, price);
+        var product = new Product(id, name, price);
         productRepository.save(product);
         return product;
     }
